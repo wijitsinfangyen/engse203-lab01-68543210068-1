@@ -1,4 +1,3 @@
-<img width="1920" height="1080" alt="Screenshot 2569-07-02 at 13 46 04 2" src="https://github.com/user-attachments/assets/d06e0a94-5c9b-4776-8dcd-201c9ed81e12" />
 # รายงานผลการปฏิบัติการ (Lab Report)
 **รหัสวิชา:** ENGSE203  
 **ชื่อวิชา:** การวิศวกรรมซอฟต์แวร์ (Software Engineering)  
