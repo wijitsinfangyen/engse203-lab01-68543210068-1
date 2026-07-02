@@ -1,3 +1,4 @@
+<img width="1920" height="1080" alt="Screenshot 2569-07-02 at 13 46 04 2" src="https://github.com/user-attachments/assets/d06e0a94-5c9b-4776-8dcd-201c9ed81e12" />
 # รายงานผลการปฏิบัติการ (Lab Report)
 **รหัสวิชา:** ENGSE203  
 **ชื่อวิชา:** การวิศวกรรมซอฟต์แวร์ (Software Engineering)  
@@ -33,7 +34,7 @@
 #### หลักฐานผลลัพธ์
 *   **คำอธิบาย:** [ใช่คำสั่ง npm run start]
 *   **รูปภาพผลลัพธ์:**
-    ![คำอธิบายภาพ](/Users/se68543210068/Desktop/Screenshot 2569-07-02 at 13.09.45 (2).png)
+    <img width="1920" height="1080" alt="Screenshot 2569-07-02 at 13 46 04 2" src="https://github.com/user-attachments/assets/5cdfa438-ebf4-43c5-8a09-0b7a164fa237" />
 
 ---
 
